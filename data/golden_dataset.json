@@ -1,0 +1,301 @@
+{
+  "version": "1.0",
+  "created": "2024-05-22",
+  "num_cases": 35,
+  "test_cases": [
+    {
+      "id": "rag_001",
+      "category": "rag",
+      "difficulty": "easy",
+      "question": "¿Qué es FastAPI?",
+      "ground_truth": "FastAPI es un framework web moderno y rápido para Python, basado en Starlette y Pydantic.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["fastapi_intro.md"]
+    },
+    {
+      "id": "rag_002",
+      "category": "rag",
+      "difficulty": "easy",
+      "question": "¿Quién creó FastAPI?",
+      "ground_truth": "FastAPI fue creado por Sebastián Ramírez.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["fastapi_intro.md"]
+    },
+    {
+      "id": "rag_003",
+      "category": "rag",
+      "difficulty": "easy",
+      "question": "¿Qué es LangChain?",
+      "ground_truth": "LangChain es un framework de código abierto para construir aplicaciones potenciadas por modelos de lenguaje.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["langchain_intro.md"]
+    },
+    {
+      "id": "rag_004",
+      "category": "rag",
+      "difficulty": "medium",
+      "question": "Explica el concepto de RAG.",
+      "ground_truth": "RAG (Retrieval-Augmented Generation) combina la recuperación de documentos con la generación de texto, proporcionando fragmentos relevantes como contexto.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["rag_overview.md"]
+    },
+    {
+      "id": "rag_005",
+      "category": "rag",
+      "difficulty": "easy",
+      "question": "¿Para qué sirve Docker?",
+      "ground_truth": "Docker es una plataforma para empaquetar, distribuir y ejecutar aplicaciones en contenedores.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["docker_basics.md"]
+    },
+    {
+      "id": "rag_006",
+      "category": "rag",
+      "difficulty": "medium",
+      "question": "¿Qué son los transformers y cuándo se introdujeron?",
+      "ground_truth": "Los transformers son arquitecturas de redes neuronales basadas en atención, introducidas en 2017 en el paper 'Attention is All You Need'.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["transformers_intro.md"]
+    },
+    {
+      "id": "rag_007",
+      "category": "rag",
+      "difficulty": "easy",
+      "question": "¿Qué es Pytest?",
+      "ground_truth": "Pytest es un framework de testing para Python que permite escribir tests simples y soporta plugins.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["pytest_guide.md"]
+    },
+    {
+      "id": "rag_008",
+      "category": "rag",
+      "difficulty": "easy",
+      "question": "¿Para qué se usa Pydantic?",
+      "ground_truth": "Pydantic se usa para la validación de datos usando anotaciones de tipo en Python.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["pydantic_intro.md"]
+    },
+    {
+      "id": "rag_009",
+      "category": "rag",
+      "difficulty": "easy",
+      "question": "¿Qué es FAISS?",
+      "ground_truth": "FAISS es una librería de Facebook para la búsqueda eficiente de vectores similares.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["faiss_intro.md"]
+    },
+    {
+      "id": "rag_010",
+      "category": "rag",
+      "difficulty": "medium",
+      "question": "¿Cómo se relaciona RAG con los modelos de lenguaje?",
+      "ground_truth": "RAG mejora los modelos de lenguaje dándoles acceso a información externa recuperada de documentos antes de generar una respuesta.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["rag_overview.md"]
+    },
+    {
+      "id": "rag_011",
+      "category": "rag",
+      "difficulty": "medium",
+      "question": "¿Qué incluye un contenedor Docker?",
+      "ground_truth": "Un contenedor incluye código, runtime, librerías y configuración necesarios para ejecutar una aplicación.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["docker_basics.md"]
+    },
+    {
+      "id": "rag_012",
+      "category": "rag",
+      "difficulty": "medium",
+      "question": "¿Cuál es el mecanismo principal de los transformers?",
+      "ground_truth": "El mecanismo principal de los transformers es la atención (attention mechanism).",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["transformers_intro.md"]
+    },
+    {
+      "id": "rag_013",
+      "category": "rag",
+      "difficulty": "medium",
+      "question": "¿Cómo ayuda Pydantic en FastAPI?",
+      "ground_truth": "Pydantic permite definir modelos de datos con validación automática y serialización a JSON en FastAPI.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["pydantic_intro.md", "fastapi_intro.md"]
+    },
+    {
+      "id": "rag_014",
+      "category": "rag",
+      "difficulty": "hard",
+      "question": "Compara FAISS con un vectorstore tradicional.",
+      "ground_truth": "FAISS está optimizado para la búsqueda de similitud de vectores a gran escala, a diferencia de bases de datos tradicionales.",
+      "expected_tool": "search_documents",
+      "relevant_docs": ["faiss_intro.md"]
+    },
+    {
+      "id": "weather_001",
+      "category": "weather",
+      "difficulty": "easy",
+      "question": "¿Cuál es el clima en Madrid?",
+      "ground_truth": "Debe consultar la API de clima para obtener la temperatura y condiciones actuales en Madrid.",
+      "expected_tool": "get_weather"
+    },
+    {
+      "id": "weather_002",
+      "category": "weather",
+      "difficulty": "easy",
+      "question": "¿Qué tiempo hace en Buenos Aires?",
+      "ground_truth": "Debe consultar la API de clima para obtener la temperatura y condiciones actuales en Buenos Aires.",
+      "expected_tool": "get_weather"
+    },
+    {
+      "id": "weather_003",
+      "category": "weather",
+      "difficulty": "easy",
+      "question": "¿Está lloviendo en Londres?",
+      "ground_truth": "Debe consultar la API de clima para verificar si hay lluvia en Londres.",
+      "expected_tool": "get_weather"
+    },
+    {
+      "id": "weather_004",
+      "category": "weather",
+      "difficulty": "medium",
+      "question": "Dime la temperatura en Tokio y si está nublado.",
+      "ground_truth": "Debe consultar la API de clima para Tokio y mencionar temperatura y nubosidad.",
+      "expected_tool": "get_weather"
+    },
+    {
+      "id": "weather_005",
+      "category": "weather",
+      "difficulty": "easy",
+      "question": "¿Hace calor en Sevilla hoy?",
+      "ground_truth": "Debe consultar la temperatura actual en Sevilla para responder.",
+      "expected_tool": "get_weather"
+    },
+    {
+      "id": "weather_006",
+      "category": "weather",
+      "difficulty": "medium",
+      "question": "¿Cuál es la humedad actual en Miami?",
+      "ground_truth": "Debe consultar la API de clima para obtener la humedad en Miami.",
+      "expected_tool": "get_weather"
+    },
+    {
+      "id": "weather_007",
+      "category": "weather",
+      "difficulty": "easy",
+      "question": "¿Qué temperatura hace en Santiago de Chile?",
+      "ground_truth": "Debe consultar la temperatura actual en Santiago de Chile.",
+      "expected_tool": "get_weather"
+    },
+    {
+      "id": "calc_001",
+      "category": "calculator",
+      "difficulty": "easy",
+      "question": "¿Cuánto es 15% de 1234.56?",
+      "ground_truth": "185.184",
+      "expected_tool": "calculate"
+    },
+    {
+      "id": "calc_002",
+      "category": "calculator",
+      "difficulty": "easy",
+      "question": "¿Cuánto es 25 por 48?",
+      "ground_truth": "1200",
+      "expected_tool": "calculate"
+    },
+    {
+      "id": "calc_003",
+      "category": "calculator",
+      "difficulty": "medium",
+      "question": "¿Cuál es la raíz cuadrada de 144 más 50?",
+      "ground_truth": "62",
+      "expected_tool": "calculate"
+    },
+    {
+      "id": "calc_004",
+      "category": "calculator",
+      "difficulty": "easy",
+      "question": "¿Cuánto es 1024 dividido por 8?",
+      "ground_truth": "128",
+      "expected_tool": "calculate"
+    },
+    {
+      "id": "calc_005",
+      "category": "calculator",
+      "difficulty": "medium",
+      "question": "¿Cuánto es 2 elevado a la potencia de 10?",
+      "ground_truth": "1024",
+      "expected_tool": "calculate"
+    },
+    {
+      "id": "calc_006",
+      "category": "calculator",
+      "difficulty": "hard",
+      "question": "Calcula el logaritmo en base 10 de 1000.",
+      "ground_truth": "3",
+      "expected_tool": "calculate"
+    },
+    {
+      "id": "calc_007",
+      "category": "calculator",
+      "difficulty": "medium",
+      "question": "¿Cuál es el resultado de (50 + 25) * 2?",
+      "ground_truth": "150",
+      "expected_tool": "calculate"
+    },
+    {
+      "id": "multi_001",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "question": "¿Qué es FastAPI y cuál es el clima en Madrid?",
+      "ground_truth": "FastAPI es un framework de Python. El clima en Madrid se consulta vía API.",
+      "expected_tools": ["search_documents", "get_weather"]
+    },
+    {
+      "id": "multi_002",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "question": "¿Cuánto es el 21% de 500 y qué tiempo hace en Barcelona?",
+      "ground_truth": "El 21% de 500 es 105. El clima en Barcelona se consulta vía API.",
+      "expected_tools": ["calculate", "get_weather"]
+    },
+    {
+      "id": "multi_003",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "question": "Explica qué es Docker y calcula 2 elevado a 16.",
+      "ground_truth": "Docker es una plataforma de contenedores. 2^16 es 65536.",
+      "expected_tools": ["search_documents", "calculate"]
+    },
+    {
+      "id": "multi_004",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "question": "¿Cuál es el precio de Bitcoin y qué es un transformer?",
+      "ground_truth": "El precio de Bitcoin se busca en la web. Un transformer es una arquitectura de red neuronal.",
+      "expected_tools": ["search_web", "search_documents"]
+    },
+    {
+      "id": "search_001",
+      "category": "web_search",
+      "difficulty": "medium",
+      "question": "¿Cuál es el precio de Bitcoin hoy?",
+      "ground_truth": "Consulta web search para el precio de Bitcoin.",
+      "expected_tool": "search_web"
+    },
+    {
+      "id": "search_002",
+      "category": "web_search",
+      "difficulty": "medium",
+      "question": "¿A cuánto cotiza Ethereum ahora?",
+      "ground_truth": "Consulta web search para el precio de Ethereum.",
+      "expected_tool": "search_web"
+    },
+    {
+      "id": "search_003",
+      "category": "web_search",
+      "difficulty": "medium",
+      "question": "Dime las últimas noticias sobre inteligencia artificial.",
+      "ground_truth": "Consulta web search para noticias de IA.",
+      "expected_tool": "search_web"
+    }
+  ]
+}
